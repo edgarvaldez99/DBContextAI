@@ -1,0 +1,4 @@
+[MESSAGES CONTROL]
+disable =
+    import-error,
+    no-name-in-module
